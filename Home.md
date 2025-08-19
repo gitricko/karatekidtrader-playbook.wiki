@@ -1,1 +1,9 @@
 Welcome to the tradejournalpics wiki!
+
+<img width="1063" height="771" alt="1candle-long-downcandle" src="https://github.com/user-attachments/assets/3c85f3bf-b784-4ad6-9d0d-6fd05cb297ac" />
+
+<img width="1112" height="811" alt="1candle-short-upcandle" src="https://github.com/user-attachments/assets/95f30857-3318-4d67-813e-e562e1135ced" />
+
+<img width="1076" height="770" alt="1candle-long-downcandle-example" src="https://github.com/user-attachments/assets/701abd4b-e510-4fa5-b129-0280c85a8e0c" />
+
+<img width="1062" height="736" alt="1candle-short-upcandle-example" src="https://github.com/user-attachments/assets/00d14700-0390-453a-8ae8-e5984d379ed7" />
