@@ -1,1 +1,1 @@
-Welcome to the karatekidtrader-playbook wiki!
+# Welcome to the Karate Kid Trader's Playbook wiki!
