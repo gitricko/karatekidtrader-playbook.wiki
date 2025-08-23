@@ -17,3 +17,4 @@ Welcome to the tradejournalpics wiki!
 
 <img width="1209" height="645" alt="eg1-AMD" src="https://github.com/user-attachments/assets/fc0cdb0d-f444-4cfe-9cc2-6b4bf93d9991" />
 
+<img width="1543" height="787" alt="eg3-NVDA" src="https://github.com/user-attachments/assets/ce297d4c-0d9a-4b52-86bd-306e247bfc94" />
