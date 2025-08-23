@@ -12,3 +12,8 @@ Welcome to the tradejournalpics wiki!
 <img width="871" height="743" alt="Entries-Short" src="https://github.com/user-attachments/assets/7aca04c6-475f-4601-a5fb-d23bf7404f75" />
 
 <img width="896" height="720" alt="Entries-Long" src="https://github.com/user-attachments/assets/c4d62796-39c8-4021-a3a4-b60457515657" />
+
+<img width="1406" height="712" alt="eg2-TSLA" src="https://github.com/user-attachments/assets/d31cf1e9-7746-4e7d-9070-52d0e1b09c21" />
+
+<img width="1209" height="645" alt="eg1-AMD" src="https://github.com/user-attachments/assets/fc0cdb0d-f444-4cfe-9cc2-6b4bf93d9991" />
+
