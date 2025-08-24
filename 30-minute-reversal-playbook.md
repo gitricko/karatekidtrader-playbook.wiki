@@ -17,6 +17,7 @@ The strategy has three main steps, with two types of reversal entries (aggressiv
 ### Step 1: Mark the 30-Minute Opening Range (if continuation did not happen)
 * Wait for the first 30 minutes (9:30–10:00 a.m. EST) to form the candle.
 * Mark the high and low of this candle, creating the "30-minute range."
+<img width="1417" height="774" alt="Screenshot 2025-08-23 at 23 21 10" src="https://github.com/user-attachments/assets/54a79048-aed2-48cc-a1e6-65880c9814c1" />
 
 ### Step 2: Wait for a Liquidity Grab
 
