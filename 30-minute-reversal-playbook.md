@@ -3,7 +3,7 @@ Source: https://www.youtube.com/watch?app=desktop&si=OkGEB4eFxpKUlr5r&v=0LmH9LkV
 # Core Setup and Philosophy
 
 ## Daily Routine
-The strategy revolves around the NY session open at 9:30 a.m. EST. The trader marks the high and low of the first candle (5, 15min) in a new session, waiting for a break above or below it on lower time frames for continuation. However, if no continuation occurs (market gravitates to the range's top/bottom without breaking out), it leads to either consolidation or reversal—the video focuses on the reversal scenario as a high-probability alternative.
+The strategy revolves around the NY session open at 9:30 a.m. EST. The trader marks the high and low of the first candle (5, 15min) in a new session, waiting for a break above or below it on lower time frames for continuation. However, if no continuation occurs (market gravitates to the range's top/bottom without breaking out), it leads to either consolidation or **reversal**. This strategy focuses on the reversal scenario as a high-probability alternative.
 
 ## Why 30-Minute Candle
 For reversals, the first 30-minute candle (9:30–10:00 a.m. EST) is key because many reversals align with news events at 10:00 a.m. This differs from shorter time frames (1, 5, 15 minute) used for continuation setups.
