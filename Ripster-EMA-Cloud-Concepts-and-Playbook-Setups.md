@@ -35,6 +35,7 @@
 **Entry (Gap holds - Go=Long):**
 - If price gaps up and bounces off the 5/12 cloud (i.e., tests cloud and then resumes higher) with volume confirmation, enter long on the bounce. If the 34/50 cloud is below and intact, bias stays long. 
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf)
+<img width="886" height="928" alt="image" src="https://github.com/user-attachments/assets/6decb8b3-d983-4844-9d17-f33e6fcaddf1" />
 
 **Notes:** Ripster emphasizes volume (relative volume) in opening moves — only trust gap setups when volume supports the move.
 
