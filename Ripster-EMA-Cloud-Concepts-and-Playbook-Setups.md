@@ -43,6 +43,7 @@
 - For a short, above the morning high or above the 5/12 cloud
 - For a long, below the low of the test candle or below the 5/12 cloud. 
 - If price decisively crosses the 34/50 cloud, CUT.
+- When in profit, trail stop-lost high as it rides the 5/12 cloud appropriately 
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf)
 
 **Target / Management:**
