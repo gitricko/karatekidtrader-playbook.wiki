@@ -79,3 +79,35 @@
 **Target / Management:** 
 - measure breakout extension using ATR **multipliers** or prior swing levels; 
 - trail with cloud to protect gains.
+
+# Day 2/3 (Day-After Continuation Setups)
+
+**What it is:** trade setups that form on the day after a large move (Day 1), where Day 2 either continues the momentum or fails. Ripster has multiple Day 2 variants he demonstrates in videos. 
+[YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc)
+
+**Timeframe:** 10-min intraday plus referencing the daily/1-hr cloud (MTF alignment). 
+
+[TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
+
+**EMA-Cloud signals to use:**
+- MTF (multi-timeframe) clouds: overlay the previous day’s daily or 1-hr 34/50 cloud onto the 10-min chart. If Day 2 price remains above the daily/1-hr 34/50 cloud, continuation is more probable. 
+[TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
+
+- On Day 2, look for price to reclaim or hold the 5/12 cloud after early pullbacks — shows intraday momentum intact.
+Entry (Continuation):
+- Enter when price reclaims the 5/12 cloud after a pullback on Day 2, ideally on a 10-min candle close above the cloud and above the prior consolidation high. Volume confirmation (higher relative volume) preferred.
+[YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc)
+
+
+**Entry (Fade / Failure):**
+- If Day 2 fails and closes under the 5/12 cloud with the 34/50 cloud above acting as resistance (or price crosses below MTF cloud), consider short (or avoid longs). 
+[YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc&utm_source=chatgpt.com)
+
+**Stop:** 
+- under the most recent invalidation cloud level (5/12 for the immediate trade, 34/50 for trend reversal). 
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
+
+**Target / Management:** 
+- scale out into strength or set fixed targets based on ATR; trail with the 5/12 cloud if the trend persists. 
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
+
