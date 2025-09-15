@@ -51,6 +51,16 @@
 - If reach ATR target, take partial profit and leave runners
 - Use the cloud as your stop-trail guide: if price closes beyond the cloud opposite to your bias, exit. 
 
-
 [TradingView](https://www.tradingview.com/script/7LPOiiMN-Ripster-EMA-Clouds/?utm_source=chatgpt.com)
 
+## Breakout (Daily/Weekly)
+**What it is**: Breakout through a congestion area with the cloud acting as a filter for true breakouts vs false moves. Weekly/daily 50/55 break for longs.
+<img width="680" height="569" alt="image" src="https://github.com/user-attachments/assets/569d4d82-e8b1-4cff-b980-be14176df090" />
+
+**Timeframe:** 10-min for entries; use 1-hr/daily to validate bigger breakouts. 
+
+**EMA-Cloud signals to use:**
+- A clean break above a resistance level where the 5/12 cloud has been pinning price, and then price clears the cloud with expanding volume — high-probability breakout.
+- Ideally, the 34/50 MTF cloud is below price (i.e., aligns with breakout direction).
+
+[YouTube](https://www.youtube.com/watch?v=mjT__FvWSXI)
