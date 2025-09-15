@@ -95,8 +95,14 @@
 
 - On Day 2, look for price to reclaim or hold the 5/12 cloud after early pullbacks — shows intraday momentum intact.
 Entry (Continuation):
+
+
+**Entry (Long / Continuation):**
+- Long if holds above 9/12; and that is above 34/50 daily
 - Enter when price reclaims the 5/12 cloud after a pullback on Day 2, ideally on a 10-min candle close above the cloud and above the prior consolidation high. Volume confirmation (higher relative volume) preferred.
-[YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc)
+[YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc) [YouTube](https://x.com/ripster47/status/1966287107980460215)
+<img width="649" height="680" alt="image" src="https://github.com/user-attachments/assets/f10a4a40-071b-4f80-88b8-686edc72a1df" />
+
 
 
 **Entry (Fade / Failure):**
@@ -105,9 +111,12 @@ Entry (Continuation):
 
 **Stop:** 
 - under the most recent invalidation cloud level (5/12 for the immediate trade, 34/50 for trend reversal). 
+- below prior low
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
 
 **Target / Management:** 
-- scale out into strength or set fixed targets based on ATR; trail with the 5/12 cloud if the trend persists. 
+- scale out into strength or set fixed targets based on ATR
+- Use psych levels for targets also.
+- trail with the 5/12 cloud if the trend persists. 
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
 
