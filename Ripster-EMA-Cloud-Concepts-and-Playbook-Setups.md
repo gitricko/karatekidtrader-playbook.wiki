@@ -64,3 +64,4 @@
 - Ideally, the 34/50 MTF cloud is below price (i.e., aligns with breakout direction).
 
 [YouTube](https://www.youtube.com/watch?v=mjT__FvWSXI)
+[YouTube](https://www.youtube.com/watch?v=aeA-wEp6XjE)
