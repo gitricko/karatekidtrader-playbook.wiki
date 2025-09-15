@@ -80,7 +80,7 @@
 - measure breakout extension using ATR **multipliers** or prior swing levels; 
 - trail with cloud to protect gains.
 
-# Day 2/3 (Day-After Continuation Setups)
+## Day 2/3 (Day-After Continuation Setups)
 
 **What it is:** trade setups that form on the day after a large move (Day 1), where Day 2 either continues the momentum or fails. Ripster has multiple Day 2 variants he demonstrates in videos. 
 [YouTube](https://www.youtube.com/watch?v=2wRaN2KYUdc)
