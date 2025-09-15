@@ -12,6 +12,15 @@
 [2]: https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com "Ripster MTF Clouds — Indicator by ripster47 — TradingView"
 [3]: https://www.ripstereducation.com/post/ema-clouds?utm_source=chatgpt.com "EMA Clouds"
 
+# Practical rules-of-thumb Ripster repeats
+- If the 5/12 cloud holds → the trend holds (in that timeframe). If it breaks, watch 34/50. 
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
+- Only reverse bias if price decisively crosses the 34/50 cloud. That’s the “final line.” 
+[Scribd](https://www.scribd.com/document/785945608/Ripster-clouds-lessons?utm_source=chatgpt.com)
+- Always check MTF clouds. A trade that lines up across timeframes (10-min + 1-hr/daily) is higher probability. 
+[TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
+- Volume matters. Use relative volume to confirm breakouts / continuation. Ripster often says don’t trust moves without volume.
+
 # Setups
 
 ## Gap & Go/Crap (with News)
