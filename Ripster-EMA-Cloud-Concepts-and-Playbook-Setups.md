@@ -1,6 +1,4 @@
-# Ripster EMA Cloud
-
-## 4 Pillars fir Stock Market Success:
+# 4 Pillars fir Stock Market Success:
 
 
 | **Pillar**     | **Meaning / Role in his trading scheme**                                                                                                                                                                                                                                                                                                                                                 |
@@ -14,9 +12,9 @@
 [2]: https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com "Ripster MTF Clouds — Indicator by ripster47 — TradingView"
 [3]: https://www.ripstereducation.com/post/ema-clouds?utm_source=chatgpt.com "EMA Clouds"
 
-## Setups
+# Setups
 
-### Gap & Go/Crap (with News)
+## Gap & Go/Crap (with News)
 **What it is**: a common morning pattern — a gap up that fails early (sells off / “craps out”) or a gap down that gets reclaimed — Ripster shows both how to short a failed gap or how to long a gap that holds. [YouTube](https://www.youtube.com/watch?v=DsmpvJIm05A)
 
 **Timeframe**: 10-minute for execution; premarket/premarket → first 30–60 minutes for confirmation.
