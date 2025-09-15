@@ -20,6 +20,7 @@
 - Always check MTF clouds. A trade that lines up across timeframes (10-min + 1-hr/daily) is higher probability. 
 [TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
 - Volume matters. Use relative volume to confirm breakouts / continuation. Ripster often says don’t trust moves without volume.
+- Only long above key clouds (e.g., 34/50 or 50/55 daily); short below. No counter-trend trades—e.g., avoid buying dips below clouds. If price crosses a cloud, flip bias (long to short)
 
 # Setups
 
