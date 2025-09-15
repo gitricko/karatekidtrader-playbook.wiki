@@ -120,3 +120,16 @@ Entry (Continuation):
 - trail with the 5/12 cloud if the trend persists. 
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
 
+## Double MTF / Confluence Cloud
+What it is: alignment of the same direction between higher timeframe cloud (1-hr/daily) and lower timeframe cloud (10-min). Ripster calls this a “Double MTF” — higher probability. 
+
+**EMA-Cloud signals to use:**
+- Both the daily/1-hr 34/50 and intraday 5/12 clouds are stacked in the same direction (price above both for longs). This confluence gives extra conviction on entries. 
+<img width="680" height="545" alt="image" src="https://github.com/user-attachments/assets/5a54f248-3ae9-4ef4-80f3-3f3761d518d1" />
+
+**Entry:**
+- when intraday price pulls to the intraday cloud and the higher timeframe cloud remains supportive; 
+- enter on a reclaim of the intraday cloud. 
+
+**Stop/Targets:** 
+- as usual — stops under cloud; larger targets acceptable because MTF alignment increases expected run.
