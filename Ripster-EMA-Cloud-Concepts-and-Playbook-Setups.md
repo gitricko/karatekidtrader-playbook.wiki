@@ -65,3 +65,17 @@
 
 [YouTube](https://www.youtube.com/watch?v=mjT__FvWSXI)
 [YouTube](https://www.youtube.com/watch?v=aeA-wEp6XjE)
+
+**Entry:** 
+- on a 10-min close above the cloud break with volume and news. 
+- A pullback to the cloud that holds is an alternative lower-risk entry. 
+[YouTube](https://www.youtube.com/watch?v=mjT__FvWSXI)
+
+**Stop:** 
+- below the breakout candle low or below the 5/12 cloud. 
+- If MTF cloud invalidated, exit. 
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
+
+**Target / Management:** 
+- measure breakout extension using ATR **multipliers** or prior swing levels; 
+- trail with cloud to protect gains.
