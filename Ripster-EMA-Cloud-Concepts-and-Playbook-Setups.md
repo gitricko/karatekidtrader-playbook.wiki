@@ -13,6 +13,7 @@
 [3]: https://www.ripstereducation.com/post/ema-clouds?utm_source=chatgpt.com "EMA Clouds"
 
 # Practical rules-of-thumb Ripster repeats
+- Only long above key clouds (e.g., 34/50 or 50/55 daily); short below. No counter-trend trades—e.g., avoid buying dips below clouds. If price crosses a cloud, flip bias (long to short)
 - If the 5/12 cloud holds → the trend holds (in that timeframe). If it breaks, watch 34/50. 
 [tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf?utm_source=chatgpt.com)
 - Only reverse bias if price decisively crosses the 34/50 cloud. That’s the “final line.” 
@@ -20,7 +21,7 @@
 - Always check MTF clouds. A trade that lines up across timeframes (10-min + 1-hr/daily) is higher probability. 
 [TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
 - Volume matters. Use relative volume to confirm breakouts / continuation. Ripster often says don’t trust moves without volume.
-- Only long above key clouds (e.g., 34/50 or 50/55 daily); short below. No counter-trend trades—e.g., avoid buying dips below clouds. If price crosses a cloud, flip bias (long to short)
+
 
 # Setups
 
