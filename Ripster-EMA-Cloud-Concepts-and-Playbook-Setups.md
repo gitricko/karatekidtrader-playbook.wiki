@@ -16,7 +16,7 @@
 
 ## Setups
 
-### Gap & Go/Crap
+### Gap & Go/Crap (with News)
 **What it is**: a common morning pattern — a gap up that fails early (sells off / “craps out”) or a gap down that gets reclaimed — Ripster shows both how to short a failed gap or how to long a gap that holds. [YouTube](https://www.youtube.com/watch?v=DsmpvJIm05A)
 
 **Timeframe**: 10-minute for execution; premarket/premarket → first 30–60 minutes for confirmation.
@@ -47,6 +47,10 @@
 **Target / Management:**
 - Quick scalp targets (1–2R) in opening range; 
 - Trail if price respects 5/12 cloud and keeps trending. 
+- Use Fib 50% as to take partial profit and leave runners
+- If reach ATR target, take partial profit and leave runners
 - Use the cloud as your stop-trail guide: if price closes beyond the cloud opposite to your bias, exit. 
+
+
 [TradingView](https://www.tradingview.com/script/7LPOiiMN-Ripster-EMA-Clouds/?utm_source=chatgpt.com)
 
