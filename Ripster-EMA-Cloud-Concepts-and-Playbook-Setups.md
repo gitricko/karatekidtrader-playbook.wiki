@@ -30,6 +30,7 @@
 **Entry (Gap Fails short):**
 - Wait for a 10-min candle close back inside or below the 5/12 cloud after the open (better if a rejection wick forms at the cloud top). Enter short once price confirms weakness (e.g., a lower high after the gap). 
 [YouTube](https://www.youtube.com/watch?v=DsmpvJIm05A)
+<img width="1391" height="1566" alt="image" src="https://github.com/user-attachments/assets/9e56fb51-2e96-4f01-be3f-1df6f7f5e78a" />
 
 **Entry (Gap holds long):**
 - If price gaps up and bounces off the 5/12 cloud (i.e., tests cloud and then resumes higher) with volume confirmation, enter long on the bounce. If the 34/50 cloud is below and intact, bias stays long. 
