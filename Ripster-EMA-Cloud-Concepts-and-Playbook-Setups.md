@@ -14,4 +14,38 @@
 [2]: https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com "Ripster MTF Clouds — Indicator by ripster47 — TradingView"
 [3]: https://www.ripstereducation.com/post/ema-clouds?utm_source=chatgpt.com "EMA Clouds"
 
+## Setups
+
+### Gap & Go/Crap
+**What it is**: a common morning pattern — a gap up that fails early (sells off / “craps out”) or a gap down that gets reclaimed — Ripster shows both how to short a failed gap or how to long a gap that holds. [YouTube](https://www.youtube.com/watch?v=DsmpvJIm05A)
+
+**Timeframe**: 10-minute for execution; premarket/premarket → first 30–60 minutes for confirmation.
+
+**EMA-Cloud signals to use:**
+- Watch the 5/12 cloud on 10-min as immediate trend line. If price gaps above but then closes under the 5/12 cloud on a 10-min candle, that’s early evidence the gap is failing.
+- The 34/50 cloud is the “final line.” If the gap pullback pushes price through the 34/50 cloud, the gap is effectively “dead” and trend bias flips. 
+[tenettradegroup.com
+](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf)
+
+**Entry (Gap Fails short):**
+- Wait for a 10-min candle close back inside or below the 5/12 cloud after the open (better if a rejection wick forms at the cloud top). Enter short once price confirms weakness (e.g., a lower high after the gap). 
+[YouTube](https://www.youtube.com/watch?v=DsmpvJIm05A)
+
+**Entry (Gap holds long):**
+- If price gaps up and bounces off the 5/12 cloud (i.e., tests cloud and then resumes higher) with volume confirmation, enter long on the bounce. If the 34/50 cloud is below and intact, bias stays long. 
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf)
+
+**Notes:** Ripster emphasizes volume (relative volume) in opening moves — only trust gap setups when volume supports the move.
+
+**Stop:** - just beyond the invalidation level: 
+- For a short, above the morning high or above the 5/12 cloud
+- For a long, below the low of the test candle or below the 5/12 cloud. 
+- If price decisively crosses the 34/50 cloud, CUT.
+[tenettradegroup.com](https://tenettradegroup.com/wp-content/uploads/2024/03/Rip-Rules-Tenet-Welcome.pdf)
+
+**Target / Management:**
+- Quick scalp targets (1–2R) in opening range; 
+- Trail if price respects 5/12 cloud and keeps trending. 
+- Use the cloud as your stop-trail guide: if price closes beyond the cloud opposite to your bias, exit. 
+[TradingView](https://www.tradingview.com/script/7LPOiiMN-Ripster-EMA-Clouds/?utm_source=chatgpt.com)
 
