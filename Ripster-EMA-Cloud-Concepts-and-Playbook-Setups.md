@@ -145,3 +145,10 @@ What it is: alignment of the same direction between higher timeframe cloud (1-hr
 **Stop/Targets:** 
 - as usual — stops under cloud; larger targets acceptable because MTF alignment increases expected run.
 [TradingView](https://www.tradingview.com/script/0L91NSeh-Ripster-MTF-Clouds/?utm_source=chatgpt.com)
+
+# Indictors and Code
+
+## ThinkOrSwim
+- MTF Clouds - V2: https://tos.mx/!Q7dn2ffx (src from: https://x.com/ripster47/status/1814000279005565127?lang=en)
+- Ripster EMA Clouds: https://tos.mx/!kbH3t8Qj
+- Satys Ripster Clouds (Alt): https://tos.mx/mSHeSlZ
