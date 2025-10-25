@@ -5,6 +5,7 @@
 
 [Summarize by](https://grok.com/share/bGVnYWN5_27bf742e-ac88-4341-bad1-da228b8d9b8e)
 
+[His Blog](https://qullamaggie.com/)
 ---
 
 ## **Interview Synthesis**
