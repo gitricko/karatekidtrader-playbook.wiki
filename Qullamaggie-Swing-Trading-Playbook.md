@@ -95,3 +95,151 @@ Today: **Tens of millions in profits**, self-funded, U.S. equities only, **mid/l
 ---
 
 **Copy, paste, and trade.**
+
+___
+
+# Kristjan Kullamägi (Qullamaggie)  
+**Complete Swing Trading Playbook**  
+*Unified synthesis of: Chat with Traders Ep. 212 (YouTube transcript) + qullamaggie.com + X/Twitch/YouTube content*
+
+---
+
+## **Trader Profile & Journey (2011–2025)**
+
+| Milestone | Details |
+|---------|--------|
+| **Start** | 2011: $5K → blew up 3–4 accounts in 2 years. Day trading micro-caps, no stops, all-in. |
+| **Breakthrough** | 2013: First $1M (mostly day trading). Realized big moves = weeks/months. |
+| **Transition** | 2013–2015: 95% swing trading. Inspired by **Stockbee**, **William O’Neil**, **Dan Zanger**. |
+| **Mastery** | 2015+: Built **Evernote database** of 1,000s of breakouts. $100M+ realized. Self-funded. |
+| **Today** | U.S. equities only. Mid/large caps. 25–35% win rate. **Home run trader**. |
+
+> **Philosophy**: “Trading is a video game.” Detached. Pattern recognition. **Small losses + big winners**. Scale aggressively. Compound.
+
+---
+
+## **Core Market Rules (Non-Negotiable)**
+
+| Rule | Why It Matters |
+|------|----------------|
+| **Trade only in bull/uptrend markets** | Breakouts fail in bears. Best: **post-correction** (5–15% SPX pullback). |
+| **Sit in cash during bears/sideways** | No setups = no trades. |
+| **Focus on leading stocks** | Top 1–2% momentum. Relative strength during pullbacks. |
+| **Ignore noise** | CNBC, hedge funds, Twitter. **Price is truth**. |
+
+---
+
+## **The 3 Timeless Setups (Made Him Tens of Millions)**  
+*From qullamaggie.com + CWT interview*
+
+### **1. Breakouts (Primary Swing Setup)**  
+**Goal**: Catch stair-step momentum (10–20x risk in bulls)
+
+| Phase | Criteria |
+|-------|----------|
+| **Leg 1** | 30–100%+ move in 1–3 months (weeks/days). |
+| **Pullback** | Higher lows, tight range (2 weeks–2 months), **surfs 10/20-day SMA**. Volatility contracts. |
+| **Breakout** | Range expansion on **↑ volume**. |
+
+#### **Entry**
+- **Daily/weekly chart** confirms breakout.
+- **Intraday**: Buy **Opening Range High (ORH)** of 1-min / 5-min / 60-min candle.
+- **Aggressive**: All-in at once. Re-enter if stopped but setup reforms.
+
+#### **Risk & Exit**
+| Step | Action |
+|------|--------|
+| **Stop** | Low of entry day (≤ ATR/ADR). |
+| **Scale Out** | Sell **20–33%** after 3–5 days (lock profit, breakeven stop). |
+| **Trail** | **10-day SMA** (fast movers) or **20-day SMA** (slower). Exit on **close below**. |
+| **Add-On** | Only if **new breakout setup forms** → treat as new trade. |
+
+> **Examples**: TSLA (2020), NVDA (2023), ALAB (Jul 2025), RGTI (Sep 2025)
+
+---
+
+### **2. Episodic Pivots (EP) – Earnings & News Gaps**  
+**Goal**: Ride surprise catalysts on neglected stocks (10–30x+)
+
+| Criteria | Details |
+|----------|---------|
+| **Gap** | 10%+ on earnings/news. |
+| **Volume** | 2–5x avg (first 15–30 min). |
+| **Fundamentals** | High EPS/revenue YoY growth + analyst beat. **Neglected** (no rally 3–6M). |
+
+#### **Entry**
+- Pre/after-hours alerts.
+- Buy **ORH** (1/5/60-min).
+
+#### **Exit**
+- Trail **10/20-day SMA** or **20/50-day**.
+- **No fixed PT** — ride momentum.
+
+> **Examples**: NVDA (2016–17), FSLR (2007), BB (2004), CVNA (2023)
+
+---
+
+### **3. Parabolic Shorts (or Longs) – Mean Reversion**  
+**Goal**: Fade extremes (5–10x risk)
+
+| Type | Setup |
+|------|-------|
+| **Short** | 50–100%+ (large cap) or 300–1000%+ (small cap) in days/weeks. 3–5 up days. |
+| **Long** | 50–60%+ drop post-parabolic. |
+
+#### **Short Entry**
+- Short **ORL** (low of 1/5-min) or first red candle.
+- Add on **VWAP fail**.
+
+#### **Long Entry**
+- ORH or first green 5-min.
+
+#### **Exit**
+- Target **10/20-day SMA bounce**.
+
+> **Examples**: LAZR (2020 short), GBTC (2017 long), OPEN/OPAD (2025 swings)
+
+---
+
+## **Stock Selection & Scanning (Daily Workflow)**
+
+| Tool | Scan Focus |
+|------|-----------|
+| **TC2000** | Scroll **all U.S. stocks daily**. No magic scan. |
+| **Momentum Leaders** | Top 1–2% up over 1M/3M/6M. Above 200-day MA. |
+| **Liquidity** | $150M+ daily volume (lower for small accounts). |
+| **Themes** | Hot sectors: AI, EVs, crypto, vaccines, lithium. |
+| **Relative Strength** | Holds up during market pullback (higher lows vs. SPX/QQQ). |
+
+> **Pro Tip**: **Discretionary eye** > scanner. Study **linearity** (orderly pullbacks).
+
+---
+
+## **Risk Management & Position Sizing**
+
+| Rule | Application |
+|------|-------------|
+| **Risk per Trade** | **0.25–1%** of account (early: 0.5–1.5%). |
+| **Position Size** | **10–20%** of account per stock (max 30% overnight). |
+| **Portfolio** | **15–30 positions** in bull runs. **30+ = overextension signal**. |
+| **Leverage** | **Margin only when winning** (“you have to deserve it”). |
+| **Scaling** | Double account → double size (percentage-based). |
+| **Withdrawals** | Only for taxes/living. **Compound everything else**. |
+
+> **Think in %**, not $. “1% is always 1%.”
+
+---
+
+## **Trade Management Workflow**
+
+```mermaid
+graph TD
+    A[Market Bullish?] -->|No| B[Sit in Cash]
+    A -->|Yes| C[Scan Leaders]
+    C --> D[Find Breakout/EP/Parabola]
+    D --> E[Buy ORH]
+    E --> F[Stop = Low of Day]
+    F --> G[Scale Out 20–33% @ 3–5 Days]
+    G --> H[Trail 10/20-day SMA]
+    H --> I[Exit on Close Below]
+    I --> J[Re-enter if New Setup]
