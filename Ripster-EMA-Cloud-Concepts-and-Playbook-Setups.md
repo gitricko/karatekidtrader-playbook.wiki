@@ -150,6 +150,7 @@ What it is: alignment of the same direction between higher timeframe cloud (1-hr
 
 ## ThinkOrSwim
 - MTF Clouds - V2: https://tos.mx/!Q7dn2ffx (src from: https://x.com/ripster47/status/1814000279005565127?lang=en)
-- Ripster EMA Clouds: https://tos.mx/!kbH3t8Qj
+- Ripster EMA Clouds: https://tos.mx/!kbH3t8Qj 
+- Ripster EMA Clouds - V2: https://t.co/h9WC4iS2sb 
 - Ripster Relative Volume: https://tos.mx/AUyvVGY
 - Satys Ripster Clouds (Alt): https://tos.mx/mSHeSlZ
