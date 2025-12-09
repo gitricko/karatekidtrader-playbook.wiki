@@ -67,25 +67,23 @@ By the end of the next trading day, one of four scenarios will occur with your i
 
 <img width="727" height="425" alt="Screenshot 2025-12-09 at 15 26 16" src="https://github.com/user-attachments/assets/6cd24f93-c8e9-4966-8052-1528ac14ec9b" />
 
-2. Click the cog icon to open the Order Rules Dialog. > 3.  Configure the Conditional Sell Order:
+2. Click the **cog icon** to open the **Order Rules Dialog. > Configure the Conditional Sell Order**:
 * Enter the share quantity as a negative number for a sell order (e.g., -10 for $1/3$ of the position).
-* Set the Order type to MARKET. (Note: We use a market order here because the ThinkScript code determines the trigger time).
-* Set the Time in Force (TIF) to GTC.
-* Select the Method as STUDY and then select Trigger as true (this option becomes available once the study is selected).
+* Set the Order type to **MARKET**. (Note: We use a market order here because the ThinkScript code determines the trigger time).
+* Set the **Time in Force (TIF)** to **GTC**.
+* Select the **Method as STUDY** and then select **Trigger** as **true** (this option becomes available once the study is selected).
 
 <img width="1016" height="602" alt="Screenshot 2025-12-09 at 15 31 51" src="https://github.com/user-attachments/assets/f454408b-c5a1-404d-8cc6-e209afd91abf" />
 
-Fill in the form accordingly. In this case:
-- I will enter `-10` for one 3rd position
-- `MARKET` order since i am using ThinkScript order to activate when to trigger the sell (true/false return by code)
-- Time in force (TIF) to be `GTC` of course
-- Choose `Method` as `STUDY` where i can enter my code and you can choose Trigger as `true` which will be available after the study been selected
-- Click on the `Edit...` button to bring up the `Study Order Condition` dialog
+3. Click the **Edit...** button to open the **Study Order Condition dialog**:
+
+* Choose a **1-minute (1m)** aggregation period instead of the default **D** to ensure the script evaluates every minute.
+* Uncheck **Include Extended-Hours Trading session** since pre/post-market sessions typically do not accept market orders.
+* Copy the ThinkScript code provided in the next section.
+
 <img width="1187" height="791" alt="Screenshot 2025-12-09 at 15 44 51" src="https://github.com/user-attachments/assets/fb6df471-6bf9-4cf8-8610-1dd80f35f232" />
 
-- In `Conditional Setup`, choose `1m` instead of default `D` so that the script will be evaluated every minute! and uncheck `Include Extended-Hours Trading session. This is because it will be a market sell order and pre/post market does not accept market orders
-- Copy the script/study from below
-- Click `OK`, Click `Save` and finally click `Confirm an Send` to submit the order
+4. Click **OK**, **Save**, and finally **Confirm and Send** to submit the conditional order.
 
 ## How to configure the conditional order via Study/ThinkScript 
 
