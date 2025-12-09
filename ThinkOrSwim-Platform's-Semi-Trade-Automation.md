@@ -30,7 +30,7 @@ In this case study, we will use the ticker **TK** as an example, hypothesizing t
   * Enter the **Trigger (Stop) Price** where ToS starts looking for a fill, e.g., **$9.39**. (The actual fill will be between $9.39 and $9.42).
 
 2. **Order Configuration (Second Row - Take Partial Profit):**
-> * Enter your take partial profit price, e.g., **$9.73**. This limit sell order is used to sell a portion (e.g., $1/3$ of the position) to "**free-roll**" the trade (move the stop-loss on the remainder to break-even or higher).
+ * Enter your take partial profit price, e.g., **$9.73**. This limit sell order is used to sell a portion (e.g., $1/3$ of the position) to "**free-roll**" the trade (move the stop-loss on the remainder to break-even or higher).
 
 3. **Order Configuration (Third Row - Hard Stop-Loss):**
 * Enter the stop-loss **Trigger** **(Stop)** price, e.g., **$9.25.**
@@ -42,17 +42,27 @@ In this case study, we will use the ticker **TK** as an example, hypothesizing t
 5. Click **Confirm and Send**.
 
 
-## Step 2: Create sell orders for automatic sell management
+## Step 2: Create Sell Orders for Automatic Sell Management
 
-By the end of next trading days. Only 4 scenario can happen:
-1. Your trade did not get executed because `TK` did not hit the high of $9.39. The buy stop limit order and the associated take profit and stop lost order will expire at the end of the day.
-2. Your trade enters and but quickly reverse to your stop-limit. In this case, you get a buy order and get protect by the stop-lost at $9.25 (may have some slippage in price)
-3. Your trade enters and the price hovers between your take profit and stop-lost. In this case, you are still protect by take profit and stop-lost order as long as it's `TIF` is set to `GTC`
-4. Your trade enters and hit the take partial profit limit order (which is good) and your stop-limit will also expired/cancel which left you unprotected without a stop-lost even though your trade is in a free-rolled.
+By the end of the next trading day, one of four scenarios will occur with your initial **OCO (One-Cancels-the-Other)** order:
 
-Regardless of scenario 2 to 4, i will still cancel the take profit (if it is still there) and stop-lost with 2 or 3 conditional sell orders with the same ThinkScript code but with different parameters.
+1. **Entry Failed (Order Expires)**: Your trade was **not executed** because the price of **TK** did not reach the trigger price ($9.39). In this event, the Buy Stop Limit order and its associated Take Profit and Stop-Loss orders will automatically expire at the end of the day.
 
-### Cancel the remainder OCO order and replace it with this SELL order
+2. **Entry and Immediate Stop-Out**: Your trade **enters**, but the price quickly reverses to your hard stop-loss. In this case, your buy order is filled, and the position is protected by the initial Stop-Loss order at $9.25 (note that slippage may occur, resulting in a slightly lower exit price).
+
+3. **Entry and Consolidation**: Your trade **enters**, and the price hovers between your Take Profit and Stop-Loss levels. The position remains protected by both the Take Profit and Stop-Loss orders, provided their **TIF (Time-in-Force)** is set to **GTC (Good-'Til-Cancel)**.
+
+4. **Entry and Partial Profit Taken (CRITICAL)**: Your trade **enters** and hits the Take Partial Profit Limit order (which is a successful outcome). Additionally, because the Take Profit and Stop-Loss were part of the initial OCO bracket, the remaining Stop-Loss order will also **automatically expire/cancel**. This leaves the remaining position **unprotected** without a hard stop, even if the trade is now "free-rolled" (risk-free).
+
+***
+**Action Required**: Regardless of scenarios 2, 3, or 4, you must immediately **cancel the initial Take Profit (if it is still active) and Stop-Loss orders** and replace them with **2 or 3 conditional SELL orders** using the ThinkScript code with different parameters to manage the dynamic exit.
+***
+
+
+### Replacing the Initial OCO Exit Orders
+
+**Before or after the entry is filled, you must cancel the remainder OCO exit orders (if they are still active) and replace them with the new conditional SELL orders.**
+
 - Create Sell order via right-click on the chart, and click on `Edit` button
 
 <img width="727" height="425" alt="Screenshot 2025-12-09 at 15 26 16" src="https://github.com/user-attachments/assets/6cd24f93-c8e9-4966-8052-1528ac14ec9b" />
