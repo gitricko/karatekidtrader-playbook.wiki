@@ -19,9 +19,9 @@ In this case study, we will use the ticker **TK** as an example, hypothesizing t
 
 
 ## Step 1: Setting up the Initial OCO Bracket Order
-<img width="1499" height="1186" alt="Screenshot 2025-12-09 at 14 36 57" src="https://github.com/user-attachments/assets/69957774-20b6-4205-8b85-a14e118871f0" />
+<img width="100%" alt="Screenshot 2025-12-09 at 14 36 57" src="https://github.com/user-attachments/assets/69957774-20b6-4205-8b85-a14e118871f0" />
 
-<img width="1215" height="203" alt="Screenshot 2025-12-09 at 14 43 24" src="https://github.com/user-attachments/assets/0972a96a-77c0-40d7-b52b-b0b49fb441a4" />
+<img width="100%" alt="Screenshot 2025-12-09 at 14 43 24" src="https://github.com/user-attachments/assets/0972a96a-77c0-40d7-b52b-b0b49fb441a4" />
 
 1. Right-click on the chart near the desired price level and select **Buy Custom > with OCO Bracket. > 2. Order Configuration (First Row - Entry):**
   * Change the first order type to **STOP LIMIT**.
@@ -65,7 +65,7 @@ By the end of the next trading day, one of four scenarios will occur with your i
 
 1. Create a **SELL** order by right-clicking on the chart and clicking **Edit**.
 
-<img width="727" height="425" alt="Screenshot 2025-12-09 at 15 26 16" src="https://github.com/user-attachments/assets/6cd24f93-c8e9-4966-8052-1528ac14ec9b" />
+<img width="100%" alt="Screenshot 2025-12-09 at 15 26 16" src="https://github.com/user-attachments/assets/6cd24f93-c8e9-4966-8052-1528ac14ec9b" />
 
 2. Click the **cog icon** to open the **Order Rules Dialog. > Configure the Conditional Sell Order**:
 * Enter the share quantity as a negative number for a sell order (e.g., -10 for $1/3$ of the position).
@@ -73,7 +73,7 @@ By the end of the next trading day, one of four scenarios will occur with your i
 * Set the **Time in Force (TIF)** to **GTC**.
 * Select the **Method as STUDY** and then select **Trigger** as **true** (this option becomes available once the study is selected).
 
-<img width="1016" height="602" alt="Screenshot 2025-12-09 at 15 31 51" src="https://github.com/user-attachments/assets/f454408b-c5a1-404d-8cc6-e209afd91abf" />
+<img width="100%" alt="Screenshot 2025-12-09 at 15 31 51" src="https://github.com/user-attachments/assets/f454408b-c5a1-404d-8cc6-e209afd91abf" />
 
 3. Click the **Edit...** button to open the **Study Order Condition dialog**:
 
@@ -81,7 +81,7 @@ By the end of the next trading day, one of four scenarios will occur with your i
 * Uncheck **Include Extended-Hours Trading session** since pre/post-market sessions typically do not accept market orders.
 * Copy the ThinkScript code provided in the next section.
 
-<img width="1187" height="791" alt="Screenshot 2025-12-09 at 15 44 51" src="https://github.com/user-attachments/assets/fb6df471-6bf9-4cf8-8610-1dd80f35f232" />
+<img width="100%" alt="Screenshot 2025-12-09 at 15 44 51" src="https://github.com/user-attachments/assets/fb6df471-6bf9-4cf8-8610-1dd80f35f232" />
 
 4. Click **OK**, **Save**, and finally **Confirm and Send** to submit the conditional order.
 
