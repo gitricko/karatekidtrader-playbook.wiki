@@ -1,7 +1,7 @@
 # Objective
 How to create order entries and sell order exist for take partials profit and stop lost that is based on dynamic conditions. This is base on Jack Corellis concept of buy stop limit order pattern as well as exit based on end of the previous day bar and profit exit on EMA eg: 10, 21 or 50 day
 
-## Scenario
+## Case-Study
 
 In this example, say i would like how `TK` is basing and might potential make an upswing tomorrow based on:
 - the current day ADR vs its average ADR(20) is less than 2/3
@@ -34,8 +34,8 @@ I would like to create a buy-limit order of the current parameters:
 By the end of next trading days. Only 4 scenario can happen:
 1. Your trade did not get executed because `TK` did not hit the high of $9.39. The buy stop limit order and the associated take profit and stop lost order will expire at the end of the day.
 2. Your trade enters and but quickly reverse to your stop-limit. In this case, you get a buy order and get protect by the stop-lost at $9.25 (may have some slippage in price)
-3. Your trade enters and hit the take partial profit limit order (which is good) and your stop-limit will also expired/cancel which left you unprotected without a stop-lost even though your trade is in a free-rolled.
-4. Your trade enters and the price hovers between your take profit and stop-lost. In this case, you are still protect by take profit and stop-lost order as long as it's `TIF` is set to `GTC`
+3. Your trade enters and the price hovers between your take profit and stop-lost. In this case, you are still protect by take profit and stop-lost order as long as it's `TIF` is set to `GTC`
+4. Your trade enters and hit the take partial profit limit order (which is good) and your stop-limit will also expired/cancel which left you unprotected without a stop-lost even though your trade is in a free-rolled.
 
 Regardless of scenario 2 to 4, i will still cancel the take profit (if it is still there) and stop-lost with 2 or 3 conditional sell orders with the same ThinkScript code but with different parameters.
 
@@ -58,6 +58,111 @@ Fill in the form accordingly. In this case:
 - In `Conditional Setup`, choose `1m` instead of default `D` so that the script will be evaluated every minute! and uncheck `Include Extended-Hours Trading session. This is because it will be a market sell order and pre/post market does not accept market orders
 - Copy the script/study from below
 - Click `OK`, Click `Save` and finally click `Confirm an Send` to submit the order
+
+## How to configure the conditional order via Study/ThinkScript 
+
+I would create 2-3 of the same order depending on the scenario. Use duplicate order from previous order so that you dont have to repeat the step after the first order has been create.
+
+For scenario 3 where take profit target has not met and i would want to ride 10 and 21 ema for take profit target the remain 2 position. I would create 3 sell orders of 10 shares each.
+
+Order 1a: Take profit on predetermine price
+```
+input hardstop_price = 9.25; 
+input emaLengthDaily = 10;
+input takeprofit_price = 9.73; # Using 99999 to ignore take profit
+input isDaysLookbackActive = No;
+input prev_days = 1;
+input min_b4_close = 10; 
+```
+
+** OR **
+
+Order 1b: Take profit on prev-day low to capture explousive growth in price
+```
+input hardstop_price = 9.25; 
+input emaLengthDaily = 10;
+input takeprofit_price = 99999;   # Using 99999 to ignore take profit
+input isDaysLookbackActive = Yes; # Enable look back
+input prev_days = 1;              # Use previous low to take profit at the end of the day
+input min_b4_close = 10; 
+```
+
+Order 2: Sell when price cross daily EMA(10)
+```
+input hardstop_price = 9.25; 
+input emaLengthDaily = 10;        # 10 Daily EMA
+input takeprofit_price = 99999;   # Using 99999 to ignore take profit
+input isDaysLookbackActive = No; 
+input prev_days = 1;              
+input min_b4_close = 10; 
+```
+
+Order 3: Sell when price cross daily EMA(21)
+```
+input hardstop_price = 9.25; 
+input emaLengthDaily = 21;        # 10 Daily EMA
+input takeprofit_price = 99999;   # Using 99999 to ignore take profit
+input isDaysLookbackActive = No; 
+input prev_days = 1;              
+input min_b4_close = 10; 
+```
+
+## Source Code for ThinkScript Study:
+```
+# Use 1-min period, no premarket!
+
+input hardstop_price = XX.XX; # Set a number
+input emaLengthDaily = 10;
+input takeprofit_price = 999999;
+input isDaysLookbackActive = No;
+input prev_days = 1;
+input min_b4_close = 10; 
+
+# hardstop_price      : your stop-loss trigger anytime
+# emaLengthDaily      : Your ema length eg: 10 or 21; or set to 999 if you dont need an EMA cross take profit.
+# takeprofit_price    : 999999 mean no fixed profit target, just SL and EMA close
+# isDaysLookbackActive: Yes, then prev_day will be effective
+# prev_days           : Lookback period for lowest low (only active near close).
+# min_b4_close        : minutes to exec trade before market close
+
+input closeTime = 1600; # 4:00 PM ET market close
+
+# 1. Condition if close above profit price, take profit immediately
+def take_profit = close > takeprofit_price;
+
+# 2. Condition if reach stop lost, sell immediately
+def stop_loss = close < hardstop_price;
+
+# --- Shared Logic for Time-Constrained Exits (Conditions 3 & 4) ---
+# Condition is true only if min_b4_close (10 * 60 seconds) or less remain until close
+def min_b4_close_inseconds = min_b4_close * 60;
+def secondsToClose = SecondsTillTime(closeTime);
+def isNearClose = if secondsToClose > 0 and secondsToClose <= min_b4_close_inseconds then 1 else 0;
+
+# 3. Daily EMA Cross Down Logic (Time-Constrained)
+def EMADaily = ExpAverage(close(period = AggregationPeriod.DAY), emaLengthDaily);
+def dailyCrossDown = close crosses below EMADaily;
+def emaCloseSell = if isNearClose and dailyCrossDown then 1 else 0;
+
+# 4. Lowest Low of Past N Days Breach (Time-Constrained)
+# Calculate the lowest low over the past 'prev_days'. 
+# [1] starts the lookback from the previous day's bar.
+# If disabled, set to NEGATIVE_INFINITY so 'close < lowestLowN' is always FALSE.
+def lowestLowN = if isDaysLookbackActive then Lowest(low(period = AggregationPeriod.DAY)[1], prev_days) else Double.NEGATIVE_INFINITY;
+
+# Trigger if current price drops below the calculated lowest low. 
+# The 'isDaysLookbackActive' check is no longer strictly needed here, 
+# but we keep it for redundancy and clarity in showing when the trigger is possible.
+def brokenPrevLowN = close < lowestLowN;
+
+# This sell condition is only active in the last 5 minutes of the trading day
+# Remove 'isNearClose and' if you need to be executed anytime
+def prevLowCloseSell = if isNearClose and brokenPrevLowN then 1 else 0;
+
+# Combine all triggers: Sell if ANY of these are true
+plot trigger = take_profit or stop_loss or emaCloseSell or prevLowCloseSell;
+
+```
 
 
   
