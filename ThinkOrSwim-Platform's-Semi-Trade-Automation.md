@@ -18,21 +18,29 @@ In this case study, we will use the ticker **TK** as an example, hypothesizing t
 * **Partial Profit Target**: A limit sell order at **.73** to take a partial profit potentially on the same day.
 
 
-## Step 1: Create Buy Limit Order with initial stop-lost and take profit target
+## Step 1: Setting up the Initial OCO Bracket Order
 <img width="1499" height="1186" alt="Screenshot 2025-12-09 at 14 36 57" src="https://github.com/user-attachments/assets/69957774-20b6-4205-8b85-a14e118871f0" />
 
-- Right click on the chart on the closest to the price and click on `Buy custom` > `with OCO Braket`
-
-### Filling the orders accordingly:
 <img width="1215" height="203" alt="Screenshot 2025-12-09 at 14 43 24" src="https://github.com/user-attachments/assets/0972a96a-77c0-40d7-b52b-b0b49fb441a4" />
 
-1. Change the first order from to `STOPLIMIT` and ensure the `TIF` column for this line is `DAY`
-2. Enter the max price you are willing to buy for `TK`, in this case, $9.42 which is 1 cent above my target
-3. Enter the trigger (aka `STP`) price where ToS start to look for the price to buy, in this case $9.39. This means your fill would some where between $9.39 to $9.42
-4. Next enter your take partial profit which is a limit sell order. In this case, it will be $9.73 for me to free roll by selling 1/3
-5. Finally, your stop-lost price `STP` where you would like to sell the full position if the trade does not goes your way after entering. In this case it is $9.25
-6. Lastly, ensure you put the amount on the left accordingly which is multiple of 3. 30 shares for entry, 10 share for take partial profit for free-roll and 30 shares for stop lost. Also, it is best to have TIF for the take profit and stop-lost to be `TIF` to be`GTC`. Just in case, you did not do Step 2 later when market closes.
-7. Click on `Confirm and Send`
+1. Right-click on the chart near the desired price level and select **Buy Custom > with OCO Bracket. > 2. Order Configuration (First Row - Entry):**
+  * Change the first order type to **STOP LIMIT**.
+  * Set the **TIF (Time-in-Force)** to **DAY**.
+  * Enter the **Limit Price** (max price willing to pay), e.g., **.42** (1 cent above the target).
+  * Enter the **Trigger (Stop) Price** where ToS starts looking for a fill, e.g., **$9.39**. (The actual fill will be between $9.39 and $9.42).
+
+2. **Order Configuration (Second Row - Take Partial Profit):**
+> * Enter your take partial profit price, e.g., **$9.73**. This limit sell order is used to sell a portion (e.g., $1/3$ of the position) to "**free-roll**" the trade (move the stop-loss on the remainder to break-even or higher).
+
+3. **Order Configuration (Third Row - Hard Stop-Loss):**
+* Enter the stop-loss **Trigger** **(Stop)** price, e.g., **$9.25.**
+
+4. **Shares and TIF:**
+* Ensure the entry share amount is a multiple of your planned partial exit (e.g., **30 shares** for entry, **10 shares **for partial profit).
+* Set the **TIF** for both the **Take Profit** and **Stop-Loss** orders to **GTC** (Good-'Til-Cancel). This is a crucial safety measure in case you forget to proceed to `Step 2 - Creating Dynamic Exit orders`.
+
+5. Click **Confirm and Send**.
+
 
 ## Step 2: Create sell orders for automatic sell management
 
