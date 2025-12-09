@@ -85,13 +85,18 @@ By the end of the next trading day, one of four scenarios will occur with your i
 
 4. Click **OK**, **Save**, and finally **Confirm and Send** to submit the conditional order.
 
-## How to configure the conditional order via Study/ThinkScript 
+## How to Configure the Conditional Order via Study/ThinkScript
 
-I would create 2-3 of the same order depending on the scenario. Use duplicate order from previous order so that you dont have to repeat the step after the first order has been create.
+After canceling the initial OCO exit orders, you need to set up 2 to 3 conditional SELL orders using the ThinkScript study to manage the remainder of your position dynamically.
 
-For scenario 3 where take profit target has not met and i would want to ride 10 and 21 ema for take profit target the remain 2 position. I would create 3 sell orders of 10 shares each.
+A highly effective practice is to create the first conditional order, then use the duplicate function to quickly generate the others, making adjustments only to the necessary input parameters.
 
-Order 1a: Take profit on predetermine price
+For the trade example in Scenario 3 (where the initial partial profit target of $9.73 **was not met**), you would create three separate 10-share sell orders to manage the remaining 30 shares, each representing a different exit strategy:
+* **Order 1**: Takes profit on a **predetermined price** or a **breach of the previous day's low** near the market close.
+* **Order 2**: Exits the trade upon a daily price cross below the **10-day EMA**.
+* **Order 3**: Exits the trade upon a daily price cross below the **21-day EMA**.
+
+**Order 1a**: Take profit on predetermine price
 ```
 input hardstop_price = 9.25; 
 input emaLengthDaily = 10;
@@ -103,7 +108,7 @@ input min_b4_close = 10;
 
 ** OR **
 
-Order 1b: Take profit on prev-day low to capture explousive growth in price
+**Order 1b**: Take profit on prev-day low to capture explosive growth in price
 ```
 input hardstop_price = 9.25; 
 input emaLengthDaily = 10;
@@ -113,7 +118,7 @@ input prev_days = 1;              # Use previous low to take profit at the end o
 input min_b4_close = 10; 
 ```
 
-Order 2: Sell when price cross daily EMA(10)
+**Order 2**: Sell when price cross daily EMA(10)
 ```
 input hardstop_price = 9.25; 
 input emaLengthDaily = 10;        # 10 Daily EMA
@@ -123,7 +128,7 @@ input prev_days = 1;
 input min_b4_close = 10; 
 ```
 
-Order 3: Sell when price cross daily EMA(21)
+**Order 3**: Sell when price cross daily EMA(21)
 ```
 input hardstop_price = 9.25; 
 input emaLengthDaily = 21;        # 10 Daily EMA
