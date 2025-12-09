@@ -13,9 +13,9 @@ In this case study, we will use the ticker **TK** as an example, hypothesizing t
 * **Underlying Strength**: It has previously shown relative strength (indicated by blue dots on the [RS-Line in the lower study](http://tos.mx/!ZtxApVVe)).
 
 **The desired initial entry and exit parameters are:**
-* **Entry**: A **Buy Stop Limit** order to execute on a breakout at **.41** on the next trading day.
-* **Initial Stop-Loss**: Set at the low of the current day, **.25**.
-* **Partial Profit Target**: A limit sell order at **.73** to take a partial profit potentially on the same day.
+* **Entry**: A **Buy Stop Limit** order to execute on a breakout at **$9.41** on the next trading day.
+* **Initial Stop-Loss**: Set at the low of the current day, **$9.25**.
+* **Partial Profit Target**: A limit sell order at **$9.73** to take a partial profit potentially on the same day.
 
 
 ## Step 1: Setting up the Initial OCO Bracket Order
