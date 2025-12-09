@@ -1,5 +1,5 @@
 # Objective
-The primary goal of this guide is to explain how to set up **semi-automated trade entries and dynamic exits** within the ThinkOrSwim (ToS) platform. This strategy combines a **buy-stop-limit order** entry pattern (inspired by Jack Corelli's concepts) with dynamic exit conditions, including:
+The primary goal of this guide is to explain how to set up **semi-automated trade entries and dynamic exits** within the ThinkOrSwim (ToS) platform. This strategy combines a **buy-stop-limit order** entry pattern (inspired by [Jack Corelli's concepts](https://www.youtube.com/watch?v=bxSHCJW06RA&t=4s)) with dynamic exit conditions, including:
 
 * **Initial Stop-Loss and Profit Target:** Set for immediate protection and partial profit-taking.
 
