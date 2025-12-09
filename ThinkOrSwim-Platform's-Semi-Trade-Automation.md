@@ -1,5 +1,9 @@
 # Objective
-How to create order entries and sell order exist for take partials profit and stop lost that is based on dynamic conditions. This is base on Jack Corellis concept of buy stop limit order pattern as well as exit based on end of the previous day bar and profit exit on EMA eg: 10, 21 or 50 day
+The primary goal of this guide is to explain how to set up **semi-automated trade entries and dynamic exits** within the ThinkOrSwim (ToS) platform. This strategy combines a **buy-stop-limit order** entry pattern (inspired by Jack Corelli's concepts) with dynamic exit conditions, including:
+
+* **Initial Stop-Loss and Profit Target:** Set for immediate protection and partial profit-taking.
+
+* **Dynamic Exit Conditions:** Based on technical criteria, such as a cross below a daily Exponential Moving Average (EMA) (e.g., 10, 21, or 50-day) or a breach of a recent low.
 
 ## Case-Study
 
