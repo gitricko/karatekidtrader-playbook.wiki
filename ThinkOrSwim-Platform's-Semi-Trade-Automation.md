@@ -63,11 +63,16 @@ By the end of the next trading day, one of four scenarios will occur with your i
 
 **Before or after the entry is filled, you must cancel the remainder OCO exit orders (if they are still active) and replace them with the new conditional SELL orders.**
 
-- Create Sell order via right-click on the chart, and click on `Edit` button
+1. Create a **SELL** order by right-clicking on the chart and clicking **Edit**.
 
 <img width="727" height="425" alt="Screenshot 2025-12-09 at 15 26 16" src="https://github.com/user-attachments/assets/6cd24f93-c8e9-4966-8052-1528ac14ec9b" />
 
-- Click on the `cog` icon to bring up the `Order Rules` Dialog
+2. Click the cog icon to open the Order Rules Dialog. > 3.  Configure the Conditional Sell Order:
+* Enter the share quantity as a negative number for a sell order (e.g., -10 for $1/3$ of the position).
+* Set the Order type to MARKET. (Note: We use a market order here because the ThinkScript code determines the trigger time).
+* Set the Time in Force (TIF) to GTC.
+* Select the Method as STUDY and then select Trigger as true (this option becomes available once the study is selected).
+
 <img width="1016" height="602" alt="Screenshot 2025-12-09 at 15 31 51" src="https://github.com/user-attachments/assets/f454408b-c5a1-404d-8cc6-e209afd91abf" />
 
 Fill in the form accordingly. In this case:
