@@ -5,17 +5,18 @@ The primary goal of this guide is to explain how to set up **semi-automated trad
 
 * **Dynamic Exit Conditions:** Based on technical criteria, such as a cross below a daily Exponential Moving Average (EMA) (e.g., 10, 21, or 50-day) or a breach of a recent low.
 
-## Case-Study
+# Case-Study
 
-In this example, say i would like how `TK` is basing and might potential make an upswing tomorrow based on:
-- the current day ADR vs its average ADR(20) is less than 2/3
-- It has low relative volume today
-- It has previous shown relative strength (blue dots on RS-Line in the lower study)
+In this case study, we will use the ticker **TK** as an example, hypothesizing that it is **consolidating ("basing")** and is positioned for a potential upswing tomorrow based on the following pre-trade analysis:
+* **Low Volatility**: The current day's **ADR (Average Daily Range)** is less than $2/3$ of its 20-day average ADR, suggesting tight consolidation.
+* **Low Activity**: The stock has low relative volume today.
+* **Underlying Strength**: It has previously shown relative strength (indicated by blue dots on the [RS-Line in the lower study](http://tos.mx/!ZtxApVVe)).
 
-I would like to create a buy-limit order of the current parameters:
-- Buy on the break at $9.41 on the next day 
-- With stop-lost at low of current day at $9.25
-- Take partial profit on at $9.73 in case it hit my target on the same day
+**The desired initial entry and exit parameters are:**
+* **Entry**: A **Buy Stop Limit** order to execute on a breakout at **.41** on the next trading day.
+* **Initial Stop-Loss**: Set at the low of the current day, **.25**.
+* **Partial Profit Target**: A limit sell order at **.73** to take a partial profit potentially on the same day.
+
 
 ## Step 1: Create Buy Limit Order with initial stop-lost and take profit target
 <img width="1499" height="1186" alt="Screenshot 2025-12-09 at 14 36 57" src="https://github.com/user-attachments/assets/69957774-20b6-4205-8b85-a14e118871f0" />
